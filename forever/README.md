@@ -8,7 +8,7 @@
 
 [导入字符串 TXT](routes/dungeons/blackrock-onyxia-alliance/Import.txt) · [路线说明](routes/dungeons/blackrock-onyxia-alliance/README.md) · [可编辑 JSON](routes/dungeons/blackrock-onyxia-alliance/Source.json)
 
-打开 TXT 的 **Raw**，复制包含 `!PS1!` 的完整一行。在游戏输入 `/polestar import`，预览 V0.8、45 步后保存或更新。已离线跑过上游导入解析和路线校验；未在国服客户端实测。V0.8 按前置、任务日志和副本行程安排一起接、一起打的任务；装备仍请按需选择。
+打开 TXT 的 **Raw**，复制包含 `!PS1!` 的完整一行。在游戏输入 `/polestar import`，预览 V0.9、45 步后保存或更新。已离线跑过上游导入解析和路线校验；未在国服客户端实测。V0.9 按前置、任务日志和副本行程安排一起接、一起打的任务；装备仍请按需选择。黑龙与索瑞森遗物可切换多个刷点。
 
 ## 相关项目
 
