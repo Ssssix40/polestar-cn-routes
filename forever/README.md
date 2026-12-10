@@ -7,8 +7,8 @@
 | 分类 | 路线 | 适用角色 | 步数 | 文件 |
 | --- | --- | --- | ---: | --- |
 | 团本开门 | 奥妮克希亚：只跑龙火护符 | 联盟 60 级 | 21 | [导入串](routes/attunements/onyxia-alliance/Import.txt) · [说明](routes/attunements/onyxia-alliance/README.md) |
-| 副本合跑 | 黑石深渊、黑上与黑龙门：可顺拿戒指、钥匙、肩膀和黑上饰品 | 联盟 60 级，按野德选装 | 35 | [导入串](routes/dungeons/blackrock-onyxia-alliance/Import.txt) · [说明](routes/dungeons/blackrock-onyxia-alliance/README.md) |
-| 装备任务 | 烈焰精华：专做龙皮肩铠 | 联盟 60 级（路线定位） | 3 | [导入串](routes/gear/essence-of-the-flame/Import.txt) · [说明](routes/gear/essence-of-the-flame/README.md) |
+| 副本合跑 | 黑石深渊＋烈焰精华＋黑龙门 V0.5（只导入这一条即可合跑） | 联盟 60 级，按野德选装 | 35 | [导入串](routes/dungeons/blackrock-onyxia-alliance/Import.txt) · [说明](routes/dungeons/blackrock-onyxia-alliance/README.md) |
+| 装备任务 | 烈焰精华：仅做肩膀时单独导入 | 联盟 60 级（路线定位） | 3 | [导入串](routes/gear/essence-of-the-flame/Import.txt) · [说明](routes/gear/essence-of-the-flame/README.md) |
 
 已做部分任务不必从头重跑。导入之后以游戏任务日志为准，直接定位到还没完成的步骤；不要同时跟两份有重叠任务的路线。
 
