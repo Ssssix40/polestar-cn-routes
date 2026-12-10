@@ -8,7 +8,7 @@
 
 [导入字符串 TXT](routes/dungeons/blackrock-onyxia-alliance/Import.txt) · [路线说明](routes/dungeons/blackrock-onyxia-alliance/README.md) · [可编辑 JSON](routes/dungeons/blackrock-onyxia-alliance/Source.json)
 
-打开 TXT 的 **Raw**，复制包含 `!PS1!` 的完整一行。在游戏输入 `/polestar import`，预览 V0.6、35 步后保存或更新。已离线校验；未在国服客户端实测。
+打开 TXT 的 **Raw**，复制包含 `!PS1!` 的完整一行。在游戏输入 `/polestar import`，预览 V0.7、35 步后保存或更新。已离线跑过上游导入解析和路线校验；未在国服客户端实测。V0.7 加入接交 NPC、要打的怪、拾取和任务物品提示。
 
 ## 相关项目
 
